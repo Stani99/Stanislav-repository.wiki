@@ -1,5 +1,5 @@
 
-Това е `инлайн код`. Ето връзка към [Google](https://www.google.com).
+Това е `инлайн код`. Ето връзка към [https://example.com).
 
 ![Алтернативен текст](https://example.com/image.jpg)
 
